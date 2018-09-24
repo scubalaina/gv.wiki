@@ -10,9 +10,11 @@ Running HMM with RNA pol genes using COG database
 `python pmg_phylogeny.py -n -f -c gv_cogs.output -o gv_rnap_faa.output -d RNAP.full -i giant_virus_proteins`
 
 Making tree
+
 `ete3 build -a gv_rnap_faa.output --cogs gv_cogs.output -C 8 -o gv_tree_build_output -w standard_trimmed_fasttree -m sptree_fasttree_all`
 
 Trimming and re-building tree
+
 Use `.fa` file from ete3 output
 
 `trimal -in tree.fa -out trimmed_tree.fa -automated1`
