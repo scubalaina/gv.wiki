@@ -1,4 +1,5 @@
 Downloading sequences from accession table
+
 `1_download_ftp.py list_of_sequences.txt downloads`
 
 Extracting proteins file from downloads
