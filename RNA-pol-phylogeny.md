@@ -7,6 +7,7 @@ Extracting proteins file from downloads
 `find downloads/ -type f -name \.*faa | xargs cp -t proteins_folder/`
 
 Running HMM with RNA pol genes using COG database
+
 `python pmg_phylogeny.py -n -f -c gv_cogs.output -o gv_rnap_faa.output -d RNAP.full -i giant_virus_proteins`
 
 Making tree
