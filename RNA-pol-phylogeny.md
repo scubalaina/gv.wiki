@@ -4,7 +4,7 @@ Downloading sequences from accession table
 
 Extracting proteins file from downloads
 
-`find downloads/ -type f -name \.*faa | xargs cp -t proteins_folder/`
+`find downloads/ -type f -name \*.protein.faa.gz | xargs cp -t proteins_folder/`
 
 Running HMM with RNA pol genes using COG database
 
